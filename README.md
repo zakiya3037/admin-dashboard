@@ -48,15 +48,11 @@ Admin-Dashboard/
 
 1. Clone the repository:
 
-   ```bash
-   git clone YOUR-REPOSITORY-URL
-   ```
+  https://github.com/zakiya3037/admin-dashboard.git
 
 2. Open the project folder:
 
-   ```bash
-   cd Admin-Dashboard
-   ```
+   cd admin-dashboard
 
 3. Open `index.html` in your browser.
 
